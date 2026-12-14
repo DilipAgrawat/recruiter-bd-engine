@@ -56,26 +56,61 @@ A typical week of BD for one recruiter covers 25 target companies. These are est
 
 The outcome to aim for: more conversations with hiring managers who are **hiring right now**, often before other agencies spot the opening.
 
-## Install it (5 minutes, no code)
+## Install
 
-**1. Get the folder.** Click the green **Code** button above → **Download ZIP** → unzip it somewhere easy, like Documents. (Or `git clone https://github.com/DilipAgrawat/recruiter-bd-engine.git`.)
+Pick the app you use. Each one takes about 2 minutes. The Recruiter BD Engine is a ready-made project folder: you download it once, open it in your AI app and start chatting.
 
-**2. Open it in your AI app and type `hi`.**
+### Claude Desktop (recommended)
 
-| App | How to open it | Support |
-|---|---|---|
-| **Claude desktop app** (easiest) | Open the **Code** tab → choose the `recruiter-bd-engine` folder → type `hi` | Full (recommended) |
-| **Claude Code** (terminal or VS Code) | In the folder, run `claude`, or open it in VS Code with the Claude Code extension → type `hi` | Full |
-| **OpenAI Codex** (app, CLI or IDE) | Open the folder as your project → type `hi` | Works through `AGENTS.md` |
-| **Google Antigravity** | **File → Open Folder** → pick the folder → type `hi` in the agent panel | Works through `AGENTS.md` |
+You need a paid Claude plan (Pro, Max, Team or Enterprise).
 
-A paid plan for your AI app is needed (for Claude: Pro or Max). The web chat at claude.ai can't open a folder, so use the desktop app.
+1. Download the folder: **[Download ZIP](https://github.com/DilipAgrawat/recruiter-bd-engine/archive/refs/heads/main.zip)**.
+2. Unzip it somewhere easy to find, for example *Documents*. You'll get a folder called `recruiter-bd-engine-main` (you can rename it).
+3. Open Claude Desktop and switch to the **Code** tab.
+4. Choose that folder as your project folder, and type:
+   > **hi**
 
-**3. Answer the setup questions.** There are 6 short rounds about your desk, niche and territory. You can skip any. Then the assistant walks you through connecting your tools.
+The assistant introduces itself, runs a short setup interview about your desk (6 rounds, skip anything), and then walks you through connecting your tools. The first time it saves a file or uses a tool, click **Allow** (or **Always allow**).
 
-**4. Say "find me companies that are hiring".** Your first hit list arrives in about 10-15 minutes.
+### Claude Code
 
-Step-by-step guide for non-technical users: **[START-HERE.md](START-HERE.md)**
+Paste these lines into your terminal, one at a time:
+
+```
+git clone https://github.com/DilipAgrawat/recruiter-bd-engine.git
+cd recruiter-bd-engine
+claude
+```
+
+Then type **"hi"**.
+
+<details>
+<summary>Other ways to open it in Claude Code</summary>
+
+**VS Code:** install the Claude Code extension, choose **File → Open Folder**, pick `recruiter-bd-engine`, open the Claude Code panel and type **"hi"**.
+
+**No git?** Use the [Download ZIP](https://github.com/DilipAgrawat/recruiter-bd-engine/archive/refs/heads/main.zip) link, unzip it, then run `claude` from inside the folder.
+</details>
+
+### Other AI agents (Codex, Antigravity and more)
+
+The repo includes an `AGENTS.md` file and skills in the open SKILL.md format (`.agents/skills/`), so agents that read them pick the system up automatically.
+
+- **OpenAI Codex:** clone or download the folder, run `codex` inside it (or open the folder as a project in the Codex app or IDE extension), and type **"hi"**.
+- **Google Antigravity:** choose **File → Open Folder**, pick the folder, and type **"hi"** in the agent panel.
+
+Connect Firecrawl, Apify and Apollo as MCP servers in that app's settings. The 4 background helpers are a Claude feature, so elsewhere the agent runs their steps itself and a hit list takes a little longer. Everything else works the same way.
+
+### Updating
+
+New versions don't install themselves. To get the latest:
+
+- **Installed with git (Claude Code, Codex, Antigravity):** in the folder, run `git pull`.
+- **Installed from the ZIP:** download the new ZIP, then copy these folders from your old copy into the new one: `my-firm`, `data`, `hit-lists`, `contacts`, `offers` and `outreach`.
+
+Your firm profile, lists, contacts and outreach live in your own folder and are never uploaded, so updating doesn't touch them.
+
+New to all this? The step-by-step guide for non-technical users is in **[START-HERE.md](START-HERE.md)**.
 
 ## Tools you connect
 
