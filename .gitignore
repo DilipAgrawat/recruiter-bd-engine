@@ -1,0 +1,29 @@
+# Secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Each firm's own data and outputs stay on their computer
+my-firm/firm-profile.md
+my-firm/tools.md
+hit-lists/*
+!hit-lists/README.md
+contacts/*
+!contacts/README.md
+offers/*
+!offers/README.md
+outreach/*
+!outreach/README.md
+data/runs/*
+!data/runs/.gitkeep

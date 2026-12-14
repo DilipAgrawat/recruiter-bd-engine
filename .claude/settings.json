@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit(/my-firm/**)",
+      "Edit(/data/**)",
+      "Edit(/hit-lists/**)",
+      "Edit(/contacts/**)",
+      "Edit(/offers/**)",
+      "Edit(/outreach/**)",
+      "WebSearch"
+    ]
+  }
+}
